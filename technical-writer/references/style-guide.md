@@ -25,10 +25,95 @@
 - Prefer simple sentence structures over compound or complex ones.
 - Prefer single-word verbs over phrasal verbs where possible.
 
+### Cleft sentences
+
+A cleft moves a plain statement into an emphasis frame: `X does Y` becomes
+`X is what does Y`, `it is X that does Y`, or `what X does is Y`. The frame
+costs a copula, a relative clause, and four or more words, and it adds only
+emphasis, never information.
+
+- Default to the plain form: `The capacitor lets the gate control the channel`,
+  not `The capacitor is what lets the gate control the channel`.
+- Keep a cleft only when it does one of three jobs: correct a specific
+  misconception, answer a question the previous sentence raised, or state a
+  definition.
+- Allow at most one per section. Emphasis is relative, so a document full of
+  clefts has none.
+- Never build a cleft that ends on an empty verb. `Pulling to ground is what
+  conducting does` ends on `does` and emphasises nothing. Write `Conducting
+  pulls the output to ground`.
+
+### The word "what"
+
+`what` in the middle of a sentence usually marks one of two faults. Check every
+instance.
+
+- A cleft, handled above. Remove the frame and use the active verb.
+- An unnamed noun: `prints what the older tool needed three passes to achieve`.
+  Here the word cannot simply be deleted, because it is standing in for a noun
+  that was never written. Name it: `prints a pattern that the older tool needed
+  three passes to build up`.
+- `what` is correct in a noun clause after a verb of knowing or asking:
+  `explains what the numbers mean`. Leave those alone.
+
+### Clipped terms
+
+When a technical term is a modifier plus a head noun, keep both. Do not drop the
+head and let the modifier stand alone as a noun, and do not attach the modifier
+to the wrong subject.
+
+The term is `opposite branching`, a property of the twigs. So:
+
+- Not `the opposite ones`, which leaves the reader to reconstruct the head noun.
+- Not `almost every British tree is alternate`, which says the tree is alternate
+  when its branching is.
+- Write `opposite branching`, `trees with alternate branching`, `the four
+  opposite-branching trees`.
+
+Hyphenate the compound when it modifies a noun: `an opposite-branching tree`,
+`a pinnate-compound leaf`. Leave it open when it is the subject itself:
+`the branching is opposite`.
+
+The same fault produces `a pinnate` for `a pinnate compound leaf`, `run the
+async` for `run the asynchronous transfer`, and `check the differential` for
+`check the differential pair`. The writer knows the missing word and the reader
+is guessing at it.
+
+Introduce the full term once, then it may be shortened only if the short form is
+itself a real term, not an orphaned adjective.
+
+### Commentary about the document
+
+Write the content, not remarks about the writing of it. Cut phrases such as
+`it is worth noting`, `this is worth seeing once`, `the thing to keep hold of`,
+`as mentioned above`, and any sentence whose subject is the article itself
+rather than the subject matter. A statement of purpose and audience in the
+opening is the exception.
+
+The same applies to the figures. Do not narrate how they were produced, or
+assert that they were produced correctly: `the leaves are coloured accurately`,
+`drawn to scale`, `rendered at high resolution`, `shot in natural light`. The
+reader assumes competence, so the claim adds nothing and invites doubt. Worse,
+it is often untrue: a set of plates can be colour-accurate and nowhere near
+size-accurate, and the sentence claiming both is then simply wrong.
+
+Say about a figure only what helps the reader use it. `The leaf is on the left
+and the bark on the right` orients them. `At the size and colour you would meet
+them` does not.
+
+This leaks in at the seam where working notes become draft prose. The decisions
+taken while making a thing are interesting to the maker and invisible to the
+reader.
+
 ## Word choice
 
-- Use US English spelling.
-- Use `Merriam-Webster` as the default dictionary.
+- Use UK English spelling: `optimise`, `signalling`, `centre`, `analyse`,
+  `licence` for the noun and `license` for the verb.
+- Use `Oxford English Dictionary` as the default dictionary. Note that Oxford
+  itself prefers `-ize`; this guide does not. Use `-ise` throughout.
+- Keep US spelling inside code, identifiers, command flags, file paths, and
+  quoted error text. Never alter a literal to match the prose, so
+  `color: #2D2D2D` and `--optimize-level` stay as written.
 - Prefer the simplest unambiguous word.
 - Avoid `e.g.`, `i.e.`, and `etc.`; write them out: `for example`, `that is`.
 - Avoid metaphors, idioms, similes, and culture-specific phrases.

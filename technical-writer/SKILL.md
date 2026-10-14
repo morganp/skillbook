@@ -102,6 +102,21 @@ For each sentence:
 - Does it contain one idea?
 - Are there any idioms, metaphors, similes, or contractions?
 - Are there any banned abbreviations (`e.g.`, `i.e.`, `etc.`)?
+- Is it a cleft (`X is what does Y`, `it is X that does Y`)? Rewrite in the
+  plain active form unless it corrects a misconception, answers the previous
+  sentence, or gives a definition. Allow at most one per section.
+- Does it use `what` mid-sentence? Either remove the cleft frame or name the
+  noun the word is standing in for. Noun clauses after verbs of knowing or
+  asking are fine.
+- Is a technical term clipped to a bare modifier (`the opposite ones`, `a
+  pinnate`, `the tree is alternate`)? Restore the head noun and attach the
+  modifier to the thing it describes: `opposite branching`, `a pinnate compound
+  leaf`, `the tree has alternate branching`.
+- Does it comment on the document rather than the subject (`it is worth
+  noting`, `as mentioned above`)? Cut it.
+- Does it narrate how a figure was produced, or claim it was produced correctly
+  (`coloured accurately`, `drawn to scale`)? Cut it, and check the claim is even
+  true before deciding.
 
 #### Words
 
