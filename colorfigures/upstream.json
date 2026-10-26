@@ -1,0 +1,12 @@
+{
+  "source": "https://april-zhu.com/colorfigures/colorfigures.tar.gz",
+  "homepage": "https://april-zhu.com/colorfigures",
+  "archive_sha256": "b74809acd591a7f209c8ba964b0b29bb050a953328aa6577581e6778d26257ff",
+  "retrieved_at": "2026-10-26T17:03:55.704401+00:00",
+  "license": "MIT",
+  "note": "The homepage GitHub link is a placeholder; no upstream Git repository is published there.",
+  "local_changes": [
+    "Converted the SKILL.md description to a YAML folded scalar so colons parse correctly; description text is unchanged.",
+    "Removed trailing whitespace in assets/core.js and assets/examples/claw.html."
+  ]
+}
