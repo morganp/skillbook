@@ -4,3 +4,5 @@ __pycache__/
 .claude/worktrees/
 arm-*
 morgan-*
+.trash/
+synced/
