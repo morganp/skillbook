@@ -20,7 +20,7 @@ openGrid grid, plus a clear statement of how it fits next to its neighbours.
 
 1. **Library** `openscad-opengrid` (MIT, pure OpenSCAD, no BOSL2).
    Installed at `~/Documents/OpenSCAD/libraries/opengrid/`, source at
-   `~/Library/Mobile Documents/com~apple~CloudDocs/Documents (home)/3DPrinter/library/opengrid/`,
+   `~/Code/3d-print-models/libraries/OpenSCAD_opengrid/`,
    public repo `github.com/morganp/openscad-opengrid`. Use it for snaps,
    bins and custom accessories: `include <opengrid/opengrid.scad>`. Read its
    README for the current module list before writing code. Key API (v1.1.0):
